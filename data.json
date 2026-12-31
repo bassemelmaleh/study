@@ -253,11 +253,116 @@
       "accent": "#fb7185",
       "items": [
         {
+          "title": "CSE344 Lecture 1: Introduction to Cybersecurity (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 39 صفحة.",
+          "driveId": "1bv_HxNpZiCoaYjgkhy7-F-du_x3qUXzR"
+        },
+        {
+          "title": "CSE344 Lecture 2: Threat Modeling and Risk (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 32 صفحة.",
+          "driveId": "1cBn3CIOE6TDPl5R88aPSnYu7BMu1Acpv"
+        },
+        {
+          "title": "CSE344 Lecture 3: Symmetric Encryption, Modes, Hash (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 44 صفحة.",
+          "driveId": "1oVA1IuqmXClOGYxB0bOJNYYDDNICbBqk"
+        },
+        {
+          "title": "CSE344 Lecture 4: Asymmetric Cryptography (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 18 صفحة.",
+          "driveId": "1thCdIALoChcge1DtOVagPMfaPZCl6rQK"
+        },
+        {
+          "title": "CSE344 Lecture 5: Public Key Infrastructure (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 22 صفحة.",
+          "driveId": "1PFb5df8-7J2EEoJ9kDeT7daQFoiab0ZV"
+        },
+        {
+          "title": "CSE344 Lecture 7: Authentication, Anonymity, Privacy (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 29 صفحة.",
+          "driveId": "1nG2OeLId79MpQfKVXfx77b-GdnYxL7vU"
+        },
+        {
           "title": "CSE344 Lecture 7: Authentication, Anonymity and Privacy",
           "type": "video",
           "date": "2026-12-30",
           "desc": "شرح الليكتشر 7 كامل: Authentication و Anonymity و Privacy.",
           "driveId": "1N4byiHREwcBgWDTxiYCLY0laY_cmZWmr"
+        },
+        {
+          "title": "CSE344 Lecture 8: Threat Models, APT, Ransomware, Social Engineering (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 55 صفحة.",
+          "driveId": "1HhaoZnoQuydQvxyxVdk79qqkXgEHQ4Zm"
+        },
+        {
+          "title": "CSE344 Lecture 9: OSINT, Endpoint, Network Defense, Standards (للطباعة)",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 36 صفحة.",
+          "driveId": "1F_Z5U5quZz2pFpx5EXl19rVBITASRu__"
+        },
+        {
+          "title": "حل Exercise Sheet 1",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 1 كامل، خطوة بخطوة.",
+          "driveId": "1J6eTihYsZIIOlk3U5x-iCjYYZC9HHgew"
+        },
+        {
+          "title": "حل Exercise Sheet 2",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 2 كامل، خطوة بخطوة.",
+          "driveId": "1rdoHWTSwx4QLt3YRYcRnq1qGXp-NdVtu"
+        },
+        {
+          "title": "حل Exercise Sheet 4",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 4 كامل (Asymmetric Cryptography).",
+          "driveId": "1wc2TgliKPnzTaddM6Wt6mBaSh-BWNdiV"
+        },
+        {
+          "title": "حل Exercise Sheet 5",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 5 كامل (PKI والشهادات).",
+          "driveId": "1B1rBmEgVloPTeRGJjmUO4krJA3TfJc8N"
+        },
+        {
+          "title": "حل Exercise Sheet 7",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 7 كامل (Authentication و Privacy).",
+          "driveId": "1m-Rn8uWrryi-lscCy-X2psGTw2DeQMVM"
+        },
+        {
+          "title": "حل Exercise Sheet 8",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 8 كامل (APT و Ransomware و Social Engineering).",
+          "driveId": "1GsyxHApkug7YJQGaGDssXdeRFaVtt6q6"
+        },
+        {
+          "title": "حل Exercise Sheet 9",
+          "type": "pdf",
+          "date": "2026-12-31",
+          "desc": "ده الحل مش ورقة الأسئلة. حل شيت 9 كامل (OSINT والشبكات والمعايير).",
+          "driveId": "1Tk4qd48TsPV7R9fKmwOT-U2JQJN0m4Iq"
         }
       ]
     },
