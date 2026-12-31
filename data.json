@@ -253,66 +253,66 @@
       "accent": "#fb7185",
       "items": [
         {
-          "title": "CSE344 Lecture 1: Introduction to Cybersecurity (للطباعة)",
+          "title": "Lecture 1: Introduction to Cybersecurity (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 39 صفحة.",
+          "desc": "شرح الليكتشر 1 كامل: كل سلايد وتحته شرحه بالمصري. 39 صفحة.",
           "driveId": "1bv_HxNpZiCoaYjgkhy7-F-du_x3qUXzR"
         },
         {
-          "title": "CSE344 Lecture 2: Threat Modeling and Risk (للطباعة)",
+          "title": "Lecture 2: Threat Modeling and Risk (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 32 صفحة.",
+          "desc": "شرح الليكتشر 2: Threat Modeling و Risk، كل سلايد وتحته شرحه. 32 صفحة.",
           "driveId": "1cBn3CIOE6TDPl5R88aPSnYu7BMu1Acpv"
         },
         {
-          "title": "CSE344 Lecture 3: Symmetric Encryption, Modes, Hash (للطباعة)",
+          "title": "Lecture 3: Symmetric Encryption, Modes, Hash (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 44 صفحة.",
+          "desc": "شرح الليكتشر 3: Symmetric Encryption والـ Modes والـ Hash، كل سلايد وتحته شرحه. 44 صفحة.",
           "driveId": "1oVA1IuqmXClOGYxB0bOJNYYDDNICbBqk"
         },
         {
-          "title": "CSE344 Lecture 4: Asymmetric Cryptography (للطباعة)",
+          "title": "Lecture 4: Asymmetric Cryptography (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 18 صفحة.",
+          "desc": "شرح الليكتشر 4: Asymmetric Cryptography، كل سلايد وتحته شرحه. 18 صفحة.",
           "driveId": "1thCdIALoChcge1DtOVagPMfaPZCl6rQK"
         },
         {
-          "title": "CSE344 Lecture 5: Public Key Infrastructure (للطباعة)",
+          "title": "Lecture 5: Public Key Infrastructure (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 22 صفحة.",
+          "desc": "شرح الليكتشر 5: PKI والشهادات، كل سلايد وتحته شرحه. 22 صفحة.",
           "driveId": "1PFb5df8-7J2EEoJ9kDeT7daQFoiab0ZV"
         },
         {
-          "title": "CSE344 Lecture 7: Authentication, Anonymity, Privacy (للطباعة)",
+          "title": "Lecture 7: Authentication, Anonymity and Privacy (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 29 صفحة.",
+          "desc": "شرح الليكتشر 7 مكتوب: Authentication و Anonymity و Privacy، كل سلايد وتحته شرحه. 29 صفحة.",
           "driveId": "1nG2OeLId79MpQfKVXfx77b-GdnYxL7vU"
         },
         {
-          "title": "CSE344 Lecture 7: Authentication, Anonymity and Privacy",
+          "title": "Lecture 7: Authentication, Anonymity and Privacy",
           "type": "video",
           "date": "2026-12-30",
           "desc": "شرح الليكتشر 7 كامل: Authentication و Anonymity و Privacy.",
           "driveId": "1N4byiHREwcBgWDTxiYCLY0laY_cmZWmr"
         },
         {
-          "title": "CSE344 Lecture 8: Threat Models, APT, Ransomware, Social Engineering (للطباعة)",
+          "title": "Lecture 8: Threat Models, APT, Ransomware, Social Engineering (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 55 صفحة.",
+          "desc": "شرح الليكتشر 8: الـ APT والـ Ransomware والـ Social Engineering، كل سلايد وتحته شرحه. 55 صفحة.",
           "driveId": "1HhaoZnoQuydQvxyxVdk79qqkXgEHQ4Zm"
         },
         {
-          "title": "CSE344 Lecture 9: OSINT, Endpoint, Network Defense, Standards (للطباعة)",
+          "title": "Lecture 9: OSINT, Endpoint, Network Defense, Standards (سلايدات وشرح)",
           "type": "pdf",
           "date": "2026-12-31",
-          "desc": "نسخة للطباعة: السلايد فوق وشرحك تحته، 36 صفحة.",
+          "desc": "شرح الليكتشر 9: OSINT والـ Endpoint والـ Network Defense والمعايير، كل سلايد وتحته شرحه. 36 صفحة.",
           "driveId": "1F_Z5U5quZz2pFpx5EXl19rVBITASRu__"
         },
         {
